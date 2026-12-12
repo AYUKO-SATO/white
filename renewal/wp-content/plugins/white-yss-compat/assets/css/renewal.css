@@ -151,8 +151,9 @@
 .white-renewal .wr-pin.is-sub::before{background:var(--wr-beige)}
 .white-renewal{--wr-pin:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%23000' stroke-width='1.5'%3E%3Cpath d='M9 16s5-4.6 5-8.5A5 5 0 0 0 4 7.5C4 11.4 9 16 9 16z'/%3E%3Ccircle cx='9' cy='7.5' r='1.8'/%3E%3C/svg%3E")}
 .white-renewal .wr-access__info .wr-more{justify-content:flex-start;margin-top:6px!important}
-.white-renewal .wr-map{background:var(--wr-green-l);border-radius:16px;min-height:220px;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.white-renewal .wr-map.is-loaded{display:block}
+.white-renewal .wr-map{background:var(--wr-green-l);border-radius:16px;min-height:300px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.white-renewal .wr-map.is-loaded{display:block;position:relative}
+.white-renewal .wr-map.is-loaded iframe{position:absolute;inset:0;height:100%}
 .white-renewal .wr-map iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
 .white-renewal .wr-map__btn{background:none!important;border:0!important;box-shadow:none!important;color:var(--wr-green-d);font-size:15px;font-weight:500;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;padding:40px;width:100%;height:100%;font-family:inherit}
 .white-renewal .wr-map__pin{width:28px;height:28px;background:var(--wr-green-d);-webkit-mask:var(--wr-pin) center/contain no-repeat;mask:var(--wr-pin) center/contain no-repeat}
